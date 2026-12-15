@@ -20,3 +20,17 @@ Estou aprendendo GitHub na prática.
 
 Esta é minha primeira modificação feita
 
+
+
+Markdown
+
+
+
+\##Minha primeira branch
+
+
+
+Estou aprendendo a trabalhar com branches
+
+Esta alteração foi feita fora da branch
+
