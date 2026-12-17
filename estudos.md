@@ -20,3 +20,13 @@ Aprender ferramentas e práticas DevOps.
 
 Em andamento.
 
+
+
+Markdown
+
+
+
+\##Próxima etapa
+
+Aprender a trabalhar com históriocp de versões no Git.
+
